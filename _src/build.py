@@ -107,6 +107,9 @@ APPS = [
 ]
 
 OTHERS = [
+    {"name": "Tappe", "icon": "assets/icons/tappe.png", "accent": "#6b5cff", "meta": "iPhone · iPad · Mac", "tech": "SwiftUI · Core Data + CloudKit · Apple Intelligence",
+     "desc": "Itinerari giorno per giorno con orari calcolati, mappe, prenotazioni, budget e diario di viaggio.",
+     "links": [("privacy e assistenza", "tappe/")]},
     {"name": "Tacito", "icon": "assets/icons/tacito.png", "accent": "#0064d2", "meta": "iPhone", "tech": "SwiftUI · SwiftData",
      "desc": "Quanto spendi in abbonamenti, quando si rinnovano e chi ti deve ancora la sua parte.",
      "links": [("privacy e assistenza", "tacito/")]},
